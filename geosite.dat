@@ -1,0 +1,40 @@
+{
+  "routing": {
+    "domainStrategy": "IPIfNonMatch",
+    "rules": [
+
+      {
+        "type": "field",
+        "domain": [
+          "geosite:telegram"
+        ],
+        "outboundTag": "proxy"
+      },
+
+      {
+        "type": "field",
+        "domain": [
+          "geosite:facebook"
+        ],
+        "outboundTag": "proxy"
+      },
+
+      {
+        "type": "field",
+        "domain": [
+          "geosite:whatsapp"
+        ],
+        "outboundTag": "proxy"
+      },
+
+      {
+        "type": "field",
+        "ip": [
+          "geoip:telegram"
+        ],
+        "outboundTag": "proxy"
+      }
+
+    ]
+  }
+}
